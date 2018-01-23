@@ -1,7 +1,9 @@
+To build a site it is useful to have data in the system to work with. Rather than manually create data or use real data, content can be generated automatically.
+
 1. Install [Devel](https://ftp.drupal.org/files/projects/devel-8.x-1.2.tar.gz) module
-1. Enable
-  * Devel
-  * Devel generate
+1. Enable:
+    * Devel
+    * Devel generate
 1. Navigate to **Configuration** and then **Generate Content** in the new **Development** section added by **devel**
 1. Select the content types to generate content for
 1. Configure options for generating nodes
