@@ -21,7 +21,7 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Revisions](https://github.com/andypattenden/acquia-d8-training/wiki/Revisions)
 * [Creating Content with Devel](https://github.com/andypattenden/acquia-d8-training/wiki/Creating-Content-with-Devel)
 ### Configure Content Displays
-* Introduction to Displays
+* [Introduction to Displays](https://github.com/andypattenden/acquia-d8-training/wiki/Introduction-to-Displays)
 * Managing the Full Content Display
 * A Page with Teasers
 ### Build Content Lists Using Views
