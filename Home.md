@@ -19,3 +19,4 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Creating Content](https://github.com/andypattenden/acquia-d8-training/wiki/Creating-Content)
 * [Managing Content](https://github.com/andypattenden/acquia-d8-training/wiki/Managing-Content)
 * [Revisions](https://github.com/andypattenden/acquia-d8-training/wiki/Revisions)
+* [Creating Content with Devel](https://github.com/andypattenden/acquia-d8-training/wiki/Creating-Content-with-Devel)
