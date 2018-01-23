@@ -1,4 +1,7 @@
-Requires:
+URL aliases are used to make URL paths friendly. By default they are in the format of `/content_type/node_id` e.g. `/node/3`. Patterns can be used to map content type paths to aliases
+e.g. an article content type node `/node/2` could be aliased to `/article/my-article`
+
+To setup Patterns, [install the modules](https://github.com/andypattenden/acquia-d8-training/wiki/Installing-Modules):
 * [Pathauto](https://www.drupal.org/project/pathauto)
 * [Token](https://www.drupal.org/project/token)
 * [CTools](https://www.drupal.org/project/ctools)
