@@ -16,5 +16,5 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Introduction to Taxonomy](https://github.com/andypattenden/acquia-d8-training/wiki/Introduction-to-Taxonomy)
 * [Setting up URL Patterns](https://github.com/andypattenden/acquia-d8-training/wiki/Setting-up-URL-Patterns)
 ### Creating and Managing Content
-* [Creating Content]()
+* [Creating Content](https://github.com/andypattenden/acquia-d8-training/wiki/Creating-Content)
 * [Managing Content](https://github.com/andypattenden/acquia-d8-training/wiki/Managing-Content)
