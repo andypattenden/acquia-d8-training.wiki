@@ -24,3 +24,9 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * Introduction to Displays
 * Managing the Full Content Display
 * A Page with Teasers
+### Build Content Lists Using Views
+* Introduction to Views
+* A Simple Block View
+* A Table with Fields
+* Image Styles
+* A Photo Gallery View
