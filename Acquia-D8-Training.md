@@ -15,3 +15,5 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Adding Fields to a Content Type](https://github.com/andypattenden/acquia-d8-training/wiki/Adding-Fields-to-a-Content-Type)
 * [Introduction to Taxonomy](https://github.com/andypattenden/acquia-d8-training/wiki/Introduction-to-Taxonomy)
 * [Setting up URL Patterns](https://github.com/andypattenden/acquia-d8-training/wiki/Setting-up-URL-Patterns)
+### Creating and Managing Content
+* [Creating Content]()
