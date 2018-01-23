@@ -2,8 +2,7 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 
 ## Introduction to Drupal
 ### Installation
-1. Download and install [Acquia Dev Desktop](https://dev.acquia.com/downloads) using the recommended defaults
-1. Follow the wizard to install a vanilla Drupal 8 instance
+* [Install Drupal](https://github.com/andypattenden/acquia-d8-training/wiki/Install-Drupal)
 
 ### Configuration
 * [Installing Modules](https://github.com/andypattenden/acquia-d8-training/wiki/Installing-Modules)
