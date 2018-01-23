@@ -1,1 +1,3 @@
-Welcome to the acquia-d8-training wiki!
+# Building a Basic Site
+## Content Basics
+* [Introduction to Content Types](https://github.com/andypattenden/acquia-d8-training/wiki/Introduction-to-Content-Types)
