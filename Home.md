@@ -4,13 +4,11 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 ### Installation
 * [Install Drupal](Install-Drupal)
 
-### Configuration
-* [Installing Modules](Installing-Modules)
-
 ## Building a Basic Site
 ### Content Basics
 * [Introduction to Content Types](Introduction-to-Content-Types)
 * [Configuring CKEditor](Configuring-CKEditor)
+### Design Content Structures and Relationships
 * [Creating a New Content Type](Creating-a-New-Content-Type)
 * [Adding Fields to a Content Type](Adding-Fields-to-a-Content-Type)
 * [Introduction to Taxonomy](Introduction-to-Taxonomy)
@@ -27,3 +25,23 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Introduction to Views](Introduction-to-Views)
 * [Creating Views](Creating-Views)
 * [Image Styles](Image-Styles)
+
+## Extending and Managing
+### Extend Drupal
+* [Introduction to Modules](Introduction-to-Modules)
+* [Finding and Evaluating Modules](Finding-and-Evaluating-Modules)
+* [Installing Modules](Installing-Modules)
+### UI &amp; Layout
+* [Introduction to Layout](Introduction-to-Layout)
+* [Block Configuration and Permissions](Block-Configuration-and-Permissions)
+* [Menu Management](Menu-Management)
+* [Introduction to Themes](Introduction-to-Themes)
+* [Installing Themes](Installing-Themes)
+* [Configuring Themes](Configuring-Themes)
+
+### User Management
+* [People Management](People-Management)
+### Site Management
+* [Reports and Help Menu](Reports-and-Help-Menu)
+* [Updating Drupal](Updating-Drupal)
+* [Updating Modules and Themes](Updating-Modules-and-Themes)
