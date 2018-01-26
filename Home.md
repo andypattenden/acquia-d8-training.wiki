@@ -3,6 +3,7 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 ## Introduction to Drupal
 ### Installation
 * [Install Drupal](Install-Drupal)
+* [Drush](Drush.md)
 
 ## Building a Basic Site
 ### Content Basics
@@ -25,6 +26,8 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Introduction to Views](Introduction-to-Views)
 * [Creating Views](Creating-Views)
 * [Image Styles](Image-Styles)
+### Multilingual Support
+* [Multilingual Support](Multilingual-Support.md)
 
 ## Extending and Managing
 ### Extend Drupal
@@ -45,3 +48,5 @@ This wiki contains notes taken whilst following the Acquia Drupal 8 Training.
 * [Reports and Help Menu](Reports-and-Help-Menu)
 * [Updating Drupal](Updating-Drupal)
 * [Updating Modules and Themes](Updating-Modules-and-Themes)
+* [Caching](Caching.md)
+* [Configuration Management](Configuration-Management)

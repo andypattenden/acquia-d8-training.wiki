@@ -1,4 +1,6 @@
 ## What is a Taxonomy?
+Taxonomy is a site-wide categorisation system.
+
 Taxonomy = Categories 
 
 e.g. Movie Genre = Vocabulary and Genres = Terms in the Vocabulary
