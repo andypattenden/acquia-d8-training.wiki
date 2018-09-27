@@ -10,3 +10,8 @@ There are 3 types of modules:
 * Core - modules which come with Drupal OOTB designed for basic functionality
 * Contributed (contrib) - a module someone in the Drupal community has built
 * Custom - custom created when a contrib or core module is not available
+
+Made up of files:
+* PHP
+* .YML
+* Twig
